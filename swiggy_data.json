@@ -1,0 +1,62 @@
+{
+  "props": {
+    "pageProps": {
+      "isMobile": false,
+      "isTablet": false,
+      "host": "https://www.swiggy.com",
+      "widgetResponse": {},
+      "errorCode": 404,
+      "analyticsConfig": {
+        "apiHost": "https://analytics.swiggy.com",
+        "userInfo": {
+          "deviceId": "a75882bc-42b4-8783-9ce5-40aa79a0a21c",
+          "sid": "-",
+          "tid": "-",
+          "userId": "-"
+        },
+        "userLocation": {
+          "lat": "0",
+          "lng": "0"
+        },
+        "platform": "Swiggy-Dweb",
+        "appVersionCode": "370"
+      },
+      "utmEvents": {
+        "utmSource": "-",
+        "utmMedium": "direct",
+        "utmContent": "-",
+        "utmCampaign": "-",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "label": "-",
+        "value": "-"
+      },
+      "addressObj": {
+        "address": "",
+        "city": "Ranchi"
+      },
+      "isLoggedIn": false
+    },
+    "__N_SSP": true
+  },
+  "page": "/[...slug]",
+  "query": {
+    "query": "Biryani",
+    "slug": [
+      "city",
+      "bangalore",
+      "search"
+    ]
+  },
+  "buildId": "o9n6I4vn4iniDaesifsuM",
+  "assetPrefix": "https://media-assets.swiggy.com/seo-web-food",
+  "isFallback": false,
+  "isExperimentalCompile": false,
+  "gssp": true,
+  "scriptLoader": [
+    {
+      "id": "google-tag-manager",
+      "strategy": "afterInteractive",
+      "children": "\n                            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n                            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n                            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n                            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n                            })(window,document,'script','dataLayer','GTM-MJV7Q8Q');\n                        "
+    }
+  ]
+}
